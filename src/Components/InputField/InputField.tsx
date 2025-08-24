@@ -18,7 +18,7 @@ export interface InputFieldProps {
   clearable?: boolean;
   className?: string;
   name?: string;
-  /** Optional Add button */
+  
   showAddButton?: boolean;
   onAddClick?: () => void;
   addButtonText?: string;
@@ -117,7 +117,7 @@ export const InputField: React.FC<InputFieldProps> = ({
           )}
         />
 
-        {/* Clear button */}
+       
         {clearable && currentValue && !loading && (
           <button
             type="button"
@@ -129,7 +129,7 @@ export const InputField: React.FC<InputFieldProps> = ({
           </button>
         )}
 
-        {/* Password toggle button */}
+       
         {isPassword && !loading && (
           <button
             type="button"
@@ -150,7 +150,7 @@ export const InputField: React.FC<InputFieldProps> = ({
         ) : null}
       </div>
 
-      {/* Optional Add Button */}
+      
       {showAddButton && onAddClick && (
         <button
           onClick={onAddClick}
